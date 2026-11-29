@@ -32,7 +32,7 @@ config:
             app: jellyfin
             widget:
               type: jellyfin
-              url: https://jellyfin.ajugeorge.com
+              url: https://jellyfin.ajugeorge.com/jellyfin
               key: "{{HOMEPAGE_VAR_JELLYFIN_API_KEY}}"
               version: 2
               enableBlocks: true
