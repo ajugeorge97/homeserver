@@ -45,6 +45,11 @@ spec:
                   fieldPath: status.podIP
             - name: HOMEPAGE_ALLOWED_HOSTS
               value: {{ join "," $allowedHosts | quote }}
+            - name: HOMEPAGE_VAR_JELLYFIN_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: homepage-jellyfin
+                  key: api-key
           ports:
             - name: http
               containerPort: 3000

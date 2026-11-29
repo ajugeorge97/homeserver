@@ -30,6 +30,12 @@ config:
             href: https://jellyfin.ajugeorge.com
             namespace: default
             app: jellyfin
+            widget:
+              type: jellyfin
+              url: https://jellyfin.ajugeorge.com
+              key: "{{HOMEPAGE_VAR_JELLYFIN_API_KEY}}"
+              version: 2
+              enableBlocks: true
     - Home:
         - Home Assistant:
             icon: home-assistant.png
