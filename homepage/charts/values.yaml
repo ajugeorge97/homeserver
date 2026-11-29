@@ -22,7 +22,17 @@ config:
     mode: cluster
   settings.yaml: "{}"
   bookmarks.yaml: "[]"
-  services.yaml: "[]"
+  services.yaml: |
+    - Media:
+        - Jellyfin:
+            href: https://jellyfin.ajugeorge.com
+            namespace: default
+            app: jellyfin
+    - Home:
+        - Home Assistant:
+            href: https://homeassistant.ajugeorge.com
+            namespace: default
+            app: homeassistant
   widgets.yaml: "[]"
   docker.yaml: "{}"
   custom.css: ""
