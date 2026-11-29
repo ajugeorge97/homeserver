@@ -1,0 +1,29 @@
+# Defaults to the Helm release namespace.
+namespace: ""
+replicaCount: 1
+
+# Comma-separated hosts for access outside the configured ingress.
+allowedHosts: ""
+
+ingress:
+  enabled: true
+  className: traefik
+  host: homepage.ajugeorge.com
+  annotations:
+    cert-manager.io/cluster-issuer: letsencrypt-prod
+  tls:
+    - secretName: homepage-tls
+      hosts:
+        - homepage.ajugeorge.com
+
+# Each key is mounted as a file in /app/config.
+config:
+  kubernetes.yaml: |
+    mode: cluster
+  settings.yaml: "{}"
+  bookmarks.yaml: "[]"
+  services.yaml: "[]"
+  widgets.yaml: "[]"
+  docker.yaml: "{}"
+  custom.css: ""
+  custom.js: ""
