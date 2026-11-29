@@ -41,6 +41,8 @@ config:
           memory: true
           showLabel: true
           label: Kubernetes
+        nodes:
+          show: false
   docker.yaml: "{}"
   proxmox.yaml: "{}"
   custom.css: ""
