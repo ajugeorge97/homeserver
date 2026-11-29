@@ -20,29 +20,23 @@ ingress:
 config:
   kubernetes.yaml: |
     mode: cluster
-  settings.yaml: "{}"
+  settings.yaml: |
+    showStats: true
   bookmarks.yaml: "[]"
   services.yaml: |
     - Media:
         - Jellyfin:
+            icon: jellyfin.png
             href: https://jellyfin.ajugeorge.com
             namespace: default
             app: jellyfin
     - Home:
         - Home Assistant:
+            icon: home-assistant.png
             href: https://homeassistant.ajugeorge.com
             namespace: default
             app: homeassistant
-  widgets.yaml: |
-    - kubernetes:
-        cluster:
-          show: true
-          cpu: true
-          memory: true
-          showLabel: true
-          label: Kubernetes
-        nodes:
-          show: false
+  widgets.yaml: "[]"
   docker.yaml: "{}"
   proxmox.yaml: "{}"
   custom.css: ""
