@@ -33,7 +33,15 @@ config:
             href: https://homeassistant.ajugeorge.com
             namespace: default
             app: homeassistant
-  widgets.yaml: "[]"
+  widgets.yaml: |
+    - kubernetes:
+        cluster:
+          show: true
+          cpu: true
+          memory: true
+          showLabel: true
+          label: Kubernetes
   docker.yaml: "{}"
+  proxmox.yaml: "{}"
   custom.css: ""
   custom.js: ""
