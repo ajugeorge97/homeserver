@@ -15,6 +15,6 @@ pihole:
   dnsmasq:
     enableCustomDnsMasq: true
     
-  additionalHostsEntries:
-    - 100.77.244.43 pihole.lan
-    - 100.77.244.43 nextcloud.lan
+    additionalHostsEntries:
+      - 100.77.244.43 pihole.lan
+      - 100.77.244.43 nextcloud.lan
