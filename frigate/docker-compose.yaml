@@ -31,4 +31,4 @@ services:
       - ./.env
 
     environment:
-      LIBVA_DRIVER_NAME: iHD
+      LIBVA_DRIVER_NAME: i965
