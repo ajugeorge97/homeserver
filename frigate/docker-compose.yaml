@@ -27,5 +27,8 @@ services:
       - "8555:8555/tcp"
       - "8555:8555/udp"
 
+    env_file:
+      - ./.env
+
     environment:
       LIBVA_DRIVER_NAME: iHD
