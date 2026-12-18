@@ -2,6 +2,9 @@
 services:
   frigate:
     container_name: frigate
+    cpus: "3.0"
+    mem_limit: 4g
+    memswap_limit: 5g
     image: ghcr.io/blakeblackshear/frigate:stable
     restart: unless-stopped
     stop_grace_period: 30s
@@ -32,3 +35,18 @@ services:
 
     environment:
       LIBVA_DRIVER_NAME: i965
+
+  mosquitto:
+    image: eclipse-mosquitto:2
+    cpus: "0.5"
+    mem_limit: 256m
+    memswap_limit: 320m
+    restart: unless-stopped
+    ports:
+      - "100.109.0.68:1883:1883"
+    volumes:
+      - ./config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
+      - mqtt-data:/mosquitto/data
+
+volumes:
+  mqtt-data:

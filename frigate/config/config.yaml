@@ -1,6 +1,10 @@
 
 mqtt:
-  enabled: false
+  enabled: true
+  host: mosquitto
+  port: 1883
+  user: frigate
+  password: "{FRIGATE_MQTT_PASSWORD}"
 
 ffmpeg:
   hwaccel_args: preset-vaapi
@@ -30,7 +34,7 @@ snapshots:
     default: 7
 
 face_recognition:
-  enabled: true
+  enabled: false
   model_size: small
   recognition_threshold: 0.9
   min_faces: 2
