@@ -7,7 +7,8 @@ mqtt:
   password: "{FRIGATE_MQTT_PASSWORD}"
 
 ffmpeg:
-  hwaccel_args: preset-vaapi
+  # hwaccel_args: preset-vaapi
+  hwaccel_args: []
 
 record:
   enabled: true
@@ -42,7 +43,8 @@ face_recognition:
 detectors:
   ov:
     type: openvino
-    device: GPU
+    # device: GPU
+    device: CPU
 
 model:
   width: 300
@@ -86,8 +88,8 @@ cameras:
 
     detect:
       enabled: true
-      width: 960
-      height: 1080
+      width: 480
+      height: 540
       fps: 5
 
     live:
@@ -106,8 +108,8 @@ cameras:
 
     detect:
       enabled: true
-      width: 960
-      height: 1080
+      width: 480
+      height: 540
       fps: 5
 
     live:
@@ -126,8 +128,8 @@ cameras:
 
     detect:
       enabled: true
-      width: 960
-      height: 1080
+      width: 480
+      height: 540
       fps: 5
 
     live:
@@ -146,8 +148,8 @@ cameras:
 
     detect:
       enabled: true
-      width: 960
-      height: 1080
+      width: 480
+      height: 540
       fps: 5
 
     live:
