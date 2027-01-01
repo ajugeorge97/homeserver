@@ -11,9 +11,9 @@ immich:
           fsGroupChangePolicy: OnRootMismatch
       containers:
         main:
-          image:
-            # renovate: datasource=docker depName=ghcr.io/immich-app/immich-server
-            tag: v3.4.2
+          # image:
+          #   # renovate: datasource=docker depName=ghcr.io/immich-app/immich-server
+          #   tag: v3.4.2
           securityContext:
             allowPrivilegeEscalation: false
             capabilities:
